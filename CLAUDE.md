@@ -2,8 +2,11 @@
 
 ## 项目目标
 编写一份程序动态行为捕获教程markdown，要包含大量的习题和参考答案（答案默认折叠）。合适时提及相关函数名但不写代码。
-关注原理与工具软件，动态 profiling 与静态 abstract interpretation 都涉及
+从理论到实践，关注原理与工具软件，动态 profiling 与静态 abstract interpretation 都涉及
 文件组织是 index.md + chapter1.md + ...
+
+## Audience
+verteran programmer and AI scientists
 
 ## 章节结构要求
 每个章节应包含：
